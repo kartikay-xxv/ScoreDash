@@ -165,3 +165,7 @@ vite.config.ts.timestamp-*
 # Notes
 notes.txt
 notes/
+
+# Folder
+# root folder - /folder_name/, anywhere in repo - /folder_name/, specific folder - give its path from root folder
+/images/
