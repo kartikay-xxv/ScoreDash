@@ -22,7 +22,7 @@ matchRouter.get('/', async (req, res) => {
         const data = await db
             .select()
             .from(matches)
-            .orderBy((desc(matches.createdAt)))
+            .orderBy(desc(matches.createdAt))
             .limit(limit)
 
         res.json({ data });
@@ -56,6 +56,7 @@ matchRouter.post('/', async (req, res) => {
 
         res.status(201).json({ data: event });
     } catch (e) {
+        console.error(e);
         res.status(500).json({ error: 'Failed to create match.', details: JSON.stringify(e) });
     }
 })
